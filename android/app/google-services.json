@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "454395352659",
+    "project_id": "notebook-85489",
+    "storage_bucket": "notebook-85489.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:454395352659:android:56f3970d6d3b7f7e4418a6",
+        "android_client_info": {
+          "package_name": "Notebook.test"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBKTDHNpk2rff46-ys0lo-x3A0E9XEfYAU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
